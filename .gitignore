@@ -1,0 +1,6 @@
+.hosts
+.host
+
+bin/
+obj/
+*.user
